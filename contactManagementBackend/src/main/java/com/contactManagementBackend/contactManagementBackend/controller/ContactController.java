@@ -66,6 +66,9 @@ public class ContactController {
                     existing.setPhoneLabel(updated.getPhoneLabel());
 
                     existing.setAddress(updated.getAddress());
+                    existing.setCategory(updated.getCategory());
+existing.setNotes(updated.getNotes());
+existing.setPhoto(updated.getPhoto());
 
                     Contact updatedContact = repository.save(existing);
                     logger.info("✅ [EDIT] Contact updated successfully: ID={}, Title={}",

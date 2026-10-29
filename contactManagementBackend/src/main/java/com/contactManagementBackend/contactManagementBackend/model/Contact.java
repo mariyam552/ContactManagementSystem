@@ -1,3 +1,4 @@
+
 package com.contactManagementBackend.contactManagementBackend.model;
 
 import jakarta.persistence.Column;
@@ -21,13 +22,17 @@ public class Contact {
     @Column(name = "email_label")
     private String emailLabel;
 
-  
     private String phone;
 
     @Column(name = "phone_label")
     private String phoneLabel;
 
     private String address;
+
+    private String category;
+
+    @Column(length = 2000)
+    private String notes;
 
     // Getters and Setters
     public Long getId() { return id; }
@@ -63,6 +68,22 @@ public class Contact {
     public void setPhoneLabel(String phoneLabel) {
         this.phoneLabel = phoneLabel;
     }
+
     public String getAddress() { return address; }
     public void setAddress(String address) { this.address = address; }
+
+    public String getCategory() { return category; }
+    public void setCategory(String category) { this.category = category; }
+
+    public String getNotes() { return notes; }
+    public void setNotes(String notes) { this.notes = notes; }
+    private String photo;
+
+public String getPhoto() {
+    return photo;
+}
+
+public void setPhoto(String photo) {
+    this.photo = photo;
+}
 }
