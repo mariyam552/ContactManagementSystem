@@ -1,0 +1,45 @@
+.auth-shell { display: flex; min-height: 100vh; background: #f4f6fb; }
+
+.auth-panel {
+  position: relative;
+  flex: 0 0 44%;
+  background: linear-gradient(160deg, #2e1a5c 0%, #7c5cc4 100%);
+  color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+.auth-panel-inner { position: relative; z-index: 1; text-align: center; padding: 40px; max-width: 420px; }
+.auth-panel-icon {
+  width: 72px; height: 72px; margin: 0 auto 24px;
+  border-radius: 18px; background: rgba(255, 255, 255, 0.14);
+  display: flex; align-items: center; justify-content: center; font-size: 34px;
+}
+.auth-panel h2 { color: #fff; font-size: 28px; margin-bottom: 12px; }
+.auth-panel p { color: #ede9fe; line-height: 1.6; }
+.auth-waves {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 45%;
+  background:
+    radial-gradient(120% 90% at 0% 100%, rgba(167, 139, 250, 0.45) 0%, transparent 60%),
+    radial-gradient(120% 90% at 100% 100%, rgba(255, 255, 255, 0.12) 0%, transparent 60%);
+}
+
+.auth-main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 32px 24px; }
+.auth-card { width: 100%; max-width: 380px; }
+.auth-card h1 { font-size: 26px; margin-bottom: 6px; }
+.auth-card .auth-sub { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+.auth-card .alt-link { text-align: center; margin-top: 22px; font-size: 14px; color: var(--muted); }
+.auth-card .row-between { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; font-size: 14px; }
+.auth-card .checkbox-line { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--muted); cursor: pointer; }
+.auth-card .checkbox-line input { accent-color: var(--primary); }
+.auth-card .text-link { color: var(--primary); font-weight: 600; text-decoration: none; }
+.auth-card .text-link:hover { text-decoration: underline; }
+
+@media (max-width: 860px) {
+  .auth-shell { flex-direction: column; }
+  .auth-panel { flex: none; padding: 40px 16px; }
+  .auth-panel-inner { padding: 16px; }
+  .auth-panel-icon { width: 56px; height: 56px; font-size: 26px; margin-bottom: 14px; }
+  .auth-panel h2 { font-size: 22px; }
+  .auth-panel p { display: none; }
+  .auth-main { padding: 28px 16px 40px; }
+}
