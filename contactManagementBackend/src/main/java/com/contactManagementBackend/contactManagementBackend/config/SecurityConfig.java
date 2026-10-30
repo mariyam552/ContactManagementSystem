@@ -63,7 +63,9 @@ public class SecurityConfig {
         CorsConfiguration config = new CorsConfiguration();
         config.setAllowedOrigins(List.of(
                 "http://localhost:3000",
-                "http://192.168.100.13:3000"
+                "http://localhost:3001",
+                "http://192.168.100.13:3000",
+                "http://192.168.100.13:3001"
         ));
         config.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
         config.setAllowedHeaders(List.of("*"));
